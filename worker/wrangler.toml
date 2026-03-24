@@ -1,0 +1,16 @@
+name = "substack-reader-api"
+main = "src/index.ts"
+compatibility_date = "2024-06-01"
+
+[vars]
+# OPENAI_API_KEY is set via `wrangler secret put OPENAI_API_KEY`
+# SESSION_SECRET is set via `wrangler secret put SESSION_SECRET`
+FRONTEND_ORIGIN = "http://localhost:5173"
+
+[[kv_namespaces]]
+binding = "SESSIONS"
+id = "placeholder-sessions-id"
+
+[[kv_namespaces]]
+binding = "TRANSLATION_CACHE"
+id = "placeholder-translation-cache-id"

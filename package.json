@@ -1,0 +1,5 @@
+{
+  "name": "my-substack",
+  "private": true,
+  "workspaces": ["worker", "frontend"]
+}
